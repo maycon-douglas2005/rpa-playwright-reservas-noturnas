@@ -20,7 +20,7 @@ def retorna_data_reserva(dia: str) -> str:
     if dia_normalizado not in DIAS_SEMANA_OFFSET:
         raise ValueError(f"Dia da semana inválido na planilha: '{dia}'")
 
-    hoje = 16 #datetime.date.today()
+    hoje = datetime.date.today()
     dias_ate_proxima_segunda = 7 - hoje.weekday()
     proxima_segunda = hoje + datetime.timedelta(days=dias_ate_proxima_segunda)
 
